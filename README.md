@@ -4,9 +4,9 @@ Libro interactivo para analizar ventas, ganancias, clientes, categorías, period
 
 ## Resultados verificados
 
-- **$1.928.888 en ventas totales**.
-- **$247.961 de ganancia total**.
-- **Teléfonos es la categoría con mayor venta: $279.464**.
+- **$1,928,888 en ventas totales**.
+- **$247,961 de ganancia total**.
+- **Teléfonos es la categoría con mayor venta: $279,464**.
 - **Diciembre es el mes con mayor venta**, con aproximadamente $241 mil en la vista general.
 
 Los importes se presentan con el símbolo monetario usado en el libro; la fuente no declara una moneda adicional en la vista del dashboard.
